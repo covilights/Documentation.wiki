@@ -8,6 +8,7 @@ Since COVID-19 does not stop at borders, we believe such contact tracing should 
 
 ## Wiki sections
 User interface documentation: https://github.com/covilights/Documentation/wiki/User-interface
+[User interface documentation](https://github.com/covilights/Documentation/wiki/User-interface)
 
 ## License
 
