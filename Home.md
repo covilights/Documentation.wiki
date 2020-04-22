@@ -11,6 +11,8 @@ When the peak of COVID-19 cases is overcome, effective contact tracing is though
 
 Since COVID-19 does not stop at borders, we believe such contact tracing should be a truly open, global project. But since many users will be based in the EU, we also want to make it GDPR compliant, and offer that data protection "gold standard" to all users. 
 
+Our goal is to follow the CCC guidelines for contact tracing apps: https://www.ccc.de/en/updates/2020/contact-tracing-requirements.
+
 ## License
 
 The project is licensed under Apache License, Version 2.0
