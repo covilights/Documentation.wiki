@@ -6,7 +6,7 @@
 ### Related initiatives, solutions, requirements & protocols
 * [CCC contact tracing app requirements](https://www.ccc.de/en/updates/2020/contact-tracing-requirements) - our goal is to be in line with these requirements
 * [Decentralized Privacy-Preserving Proximity Tracing (DP3T)](https://github.com/DP-3T) - fully decentralized model in line with CCC requirements. Includes SDKs for apps & backends.
-* [Pan-European Privacy-Preserving Proximity Tracing (PEPP-PT)](https://github.com/pepp-pt) - documentation only (to date). Not fully decentralized, uses a centralized model (DP3T left PEPP-PT initiative).
+* [Pan-European Privacy-Preserving Proximity Tracing (PEPP-PT)](https://github.com/pepp-pt) - documentation only (to date). Not fully decentralized, uses a centralized model (DP3T left PEPP-PT initiative for that reason).
 
 ## What is CoviLights?
 CoviLights is a project to create a GDPR compliant contact tracing app for Covid-19 contact tracing purposes. 
