@@ -3,6 +3,11 @@
 ### UX 
 [User interface documentation](https://github.com/covilights/Documentation/wiki/User-interface)
 
+### Related initiatives, solutions, requirements & protocols
+[CCC contact tracing app requirements] (https://www.ccc.de/en/updates/2020/contact-tracing-requirements)
+[Decentralized Privacy-Preserving Proximity Tracing] (https://github.com/DP-3T)
+[Pan-European Privacy-Preserving Proximity Tracing] (https://github.com/pepp-pt)
+
 ## What is CoviLights?
 CoviLights is a project to create a GDPR compliant contact tracing app for Covid-19 contact tracing purposes. 
 
