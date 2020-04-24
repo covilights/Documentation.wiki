@@ -27,11 +27,11 @@ Our apps are built to follow the following [CCC principles for contact tracing a
 
 In addition, CoviLights development should follow these principles:
 
-**11. Open access to the project and the code **
+**11. Open access to the project and the code**
 
 Unlike other initiatives, we believe as a global, cross-society challenge, anyone should be able to contribute and leverage the CoviLights project. 
 
-**12. Interoperability **
+**12. Interoperability**
 
 In order to not split the population of users that use contact tracing apps, we endeavour to be interoperable with as many other COVID-19 contact tracing systems as possible, as long as this can be achieved with violating our other principles.
 
