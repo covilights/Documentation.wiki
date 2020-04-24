@@ -1,9 +1,14 @@
 ## What is CoviLights?
 CoviLights is a project to create a GDPR compliant contact tracing app for Covid-19 contact tracing purposes.
 
+## Motivation
+Effective contact tracing is thought to be an important element of maintaining new infections at a low level and controlling community spread of COVID-19. With the ability to track exposure and contacts at large scale and even between strangers, we believe smartphone apps can be a powerful supporting element in contact tracing efforts.
+
 ## CoviLights principles 
 
-Our apps are built to follow the following [CCC principles for contact tracing apps](https://www.ccc.de/en/updates/2020/contact-tracing-requirements):
+Since COVID-19 does not stop at borders, we believe contact tracing should be a truly open, global project. And it must be done in a way that protects the privacy of users.
+
+Our apps are built to follow the [CCC principles for contact tracing apps](https://www.ccc.de/en/updates/2020/contact-tracing-requirements):
 
 **1. Epidemiological sense & purpose**
 
@@ -49,13 +54,6 @@ In order to not split the population of users that use contact tracing apps, we 
 ### Communication
 
 We have a Slack group on https://covilights.slack.com. Contact us on covilights@gmail.com for questions or to join the Slack group.
-
-## Motivation
-When the peak of COVID-19 cases is overcome, effective contact tracing is thought to be an important element of maintaining infections at a low level. By providing effective contact tracing, smartphone apps can be part of exit strategies.
-
-Since COVID-19 does not stop at borders, we believe such contact tracing should be a truly open, global project. But since many users will be based in the EU, we also want to make it GDPR compliant, and offer that data protection "gold standard" to all users. 
-
-Our goal is to follow the CCC guidelines for contact tracing apps: https://www.ccc.de/en/updates/2020/contact-tracing-requirements.
 
 ## License
 
