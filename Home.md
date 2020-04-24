@@ -45,6 +45,9 @@ In order to not split the population of users that use contact tracing apps, we 
 ### UX 
 [User interface documentation](https://github.com/covilights/Documentation/wiki/User-interface)
 
+### Localization
+[Localization documentation](https://github.com/covilights/Documentation/wiki/Localization)
+
 ### Related initiatives, solutions, requirements & protocols
 * [CCC contact tracing app requirements](https://www.ccc.de/en/updates/2020/contact-tracing-requirements) - our goal is to be in line with these requirements
 * [Decentralized Privacy-Preserving Proximity Tracing (DP3T)](https://github.com/DP-3T) - fully decentralized model in line with CCC requirements. Includes SDKs for apps & backends.
