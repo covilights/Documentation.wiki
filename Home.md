@@ -6,14 +6,23 @@ CoviLights is a project to create a GDPR compliant contact tracing app for Covid
 Our apps are built to follow the following [CCC principles for contact tracing apps](https://www.ccc.de/en/updates/2020/contact-tracing-requirements):
 
 **1. Epidemiological sense & purpose**
+
 **2. Voluntariness & freedom from discrimination**
+
 **3. Fundamental privacy**
+
 **4. Transparency and verifiability**
+
 **5. No central entity to trust**
+
 **6. Data economy**
+
 **7. Anonymity**
+
 **8. No creation of central movement or contact profiles**
+
 **9. Unlinkability**
+
 **10. Unobservability of communication**
 
 In addition, CoviLights development should follow these principles:
