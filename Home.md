@@ -9,6 +9,10 @@
 * [Pan-European Privacy-Preserving Proximity Tracing (PEPP-PT)](https://github.com/pepp-pt) - documentation only (to date). Not fully decentralized, uses a centralized model (DP3T left PEPP-PT initiative for that reason). Many country and "official" solutions in the EU may be based on this initiative (claim 7 countries "committed" and 40 in the pipeline). 
 * [Apple & Google privacy preserving contact tracing initiative](https://www.apple.com/covid19/contacttracing) - homepage of the Apple/Google initiative. Includes the following specs: [Contact Tracing Blueooth spec](https://covid19-static.cdn-apple.com/applications/covid19/current/static/contact-tracing/pdf/ContactTracing-BluetoothSpecificationv1.1.pdf), [Contact Tracing cryptography solution](https://covid19-static.cdn-apple.com/applications/covid19/current/static/contact-tracing/pdf/ContactTracing-CryptographySpecification.pdf) and [Contact Tracing framework API](https://covid19-static.cdn-apple.com/applications/covid19/current/static/contact-tracing/pdf/ContactTracing-FrameworkDocumentation.pdf)
 
+### Communication
+
+We have a Slack group on https://covilights.slack.com. Contact us on covilights@gmail.com for questions or to join the Slack group.
+
 ## What is CoviLights?
 CoviLights is a project to create a GDPR compliant contact tracing app for Covid-19 contact tracing purposes. 
 
