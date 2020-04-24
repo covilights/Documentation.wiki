@@ -1,5 +1,5 @@
 ## What is CoviLights?
-CoviLights is a project to create a GDPR compliant contact tracing app for Covid-19 contact tracing purposes.
+CoviLights is a project to create a privacy preserving contact tracing app for Covid-19 contact tracing purposes.
 
 ## Motivation
 Effective contact tracing is thought to be an important element of maintaining new infections at a low level and controlling community spread of COVID-19. With the ability to track exposure and contacts at large scale and even between strangers, we believe smartphone apps can be a powerful supporting element in contact tracing efforts.
