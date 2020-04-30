@@ -58,6 +58,10 @@ In order to not split the population of users that use contact tracing apps, we 
 
 We have a Slack group on https://covilights.slack.com. Contact us on covilights@gmail.com for questions or to join the Slack group.
 
+### Who is CoviLights?
+
+CoviLights is a group of people passionate about creating a user friendly, privacy preserving app for COVID-19 contact tracing. There is no company behind this project, just individuals. We are not partnering with governments or other partners, commercial or non-profit. We want to take the politics and company manoeuvring out of the development of this critical piece of health infrastructure. Whoever wants to contribute or collaborate can do so as an open source contributor. No need to ask for permission. Just do it!
+
 ## License
 
 The project is licensed under Apache License, Version 2.0
