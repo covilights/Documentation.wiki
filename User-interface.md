@@ -12,9 +12,6 @@ The UI reflects the statuses as shown below:
 The current flows and visual design detail is documented in Figma. The same style should be used for further contributions.
 https://www.figma.com/file/Ij9ViaAUBnmmsidQourBsC/COVID?node-id=0%3A1
 
-The basic flows are available also as a prototype from Figma:
-https://www.figma.com/file/Ij9ViaAUBnmmsidQourBsC/COVID?node-id=0%3A1
-
 The use cases specified in the Figma are:
 * First time use
 * Change status manually
@@ -22,7 +19,5 @@ The use cases specified in the Figma are:
 * Change share proximity setting
 * Share app
 
-The following image shows the main steps of the first time use.
-
-![](https://github.com/covilights/Documentation/blob/master/App_screens/FTU.png)
+There is an additional page which describes the design if Apple/Google COVID-API is taken into use.
 
