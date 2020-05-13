@@ -45,10 +45,10 @@ Following this very basic framework should help create an encouraging environmen
 
 Next steps
 
-Evaluate copy and language in app, Git, etc.
-Propose new terminology
+* Evaluate copy and language in app, Git, etc.
+* Propose new terminology
 
 Roadmap
 
-Finalise terminology
-Communications design (website, emails, etc.)
+* Finalise terminology
+* Communications design (website, emails, etc.)
